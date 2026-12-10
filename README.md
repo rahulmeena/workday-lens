@@ -6,9 +6,9 @@
 
 Turn a day of desktop activity into a timeline you can understand. Workday Lens by Navya AI follows the context of your work across apps, documents, browsers and meetings, then turns it into clear insights: what you worked on, where your focus went, and how the day unfolded.
 
-That history becomes a lasting, structured memory on your machine, from short activity windows to daily and weekly summaries. It is also a foundation for giving your AI agents useful work context. Developers can retrieve summaries through the local API today; dedicated agent connectors are on the [roadmap](docs/roadmap.md#memory-for-your-agents). [Explore the agent-memory direction →](docs/agent-memory.md)
+That history becomes a lasting, structured memory on your machine, from short activity windows to daily and weekly summaries. It is also a foundation for giving your AI agents useful work context. Developers can retrieve summaries through the local API today; dedicated agent connectors are on the [roadmap](docs/roadmap.md#memory-for-your-agents). [Explore the agent-memory direction →](integrations/README.md)
 
-[Windows beta download](https://navya.ai/download) · [How it works](#how-it-works) · [Model support](#model-support) · [Evaluation](docs/evaluation.md) · [Architecture](docs/architecture.md)
+[Windows beta download](https://navya.ai/download) · [How it works](#how-it-works) · [Model support](#model-support) · [Evaluation](docs/evaluation.md) · [Architecture](architecture/README.md)
 
 ## Product preview
 
@@ -51,7 +51,7 @@ This is a personal activity tool. It infers context from incomplete evidence; it
 
 Your work does not begin when you open a chat. Workday Lens preserves the context around it: the project you were working on, the task you returned to, and the details behind a daily summary. The aim is to let the agents you choose start with that context instead of asking you to reconstruct it each time.
 
-Today, developers can use the local API to retrieve selected summaries and inspect their underlying activity. Ready-made connectors for assistants such as Claude and Codex, portable context exports, and controls for scoped sharing are planned. [Current API and integration roadmap →](docs/agent-memory.md)
+Today, developers can use the local API to retrieve selected summaries and inspect their underlying activity. Ready-made connectors for assistants such as Claude and Codex, portable context exports, and controls for scoped sharing are planned. [Current API and integration roadmap →](integrations/README.md)
 
 ## Platform status
 
@@ -73,7 +73,7 @@ The inference provider depends on the version you run. **Evaluating a model does
 | macOS development | OpenAI API **or local Qwen3.5-4B Q4_K_M via llama.cpp** | Integration verified by the maintainer; public installer planned |
 | Evaluation workflow | 25 local/open-weight and 4 closed-source model identities investigated | Research coverage; not a list of supported app providers |
 
-Local Qwen handles activity windows, hierarchical summaries and day stories; Gantt ranking/composition currently use deterministic fallbacks in local mode. Broader local-model choice, Windows local inference, and packaged setup are [roadmap work](docs/roadmap.md#inference-and-model-choice). [Provider details →](docs/model-support.md)
+Local Qwen handles activity windows, hierarchical summaries and day stories; Gantt ranking/composition currently use deterministic fallbacks in local mode. Broader local-model choice, Windows local inference, and packaged setup are [roadmap work](docs/roadmap.md#inference-and-model-choice). [Provider details →](platforms/README.md)
 
 ## How it works
 
@@ -91,7 +91,7 @@ flowchart LR
 
 *The diagram describes the two implementations. The hierarchy and local Qwen path are in the macOS development version; Windows beta uses its earlier analysis pipeline.*
 
-The engineering focus is turning noisy, continuous desktop observations into useful context with bounded prompts, background processing, recoverable queues, and inspectable evidence. The [architecture guide](docs/architecture.md) explains the implementation and tradeoffs.
+The engineering focus is turning noisy, continuous desktop observations into useful context with bounded prompts, background processing, recoverable queues, and inspectable evidence. The [architecture guide](architecture/README.md) explains the implementation and tradeoffs.
 
 | Layer | Implementation |
 | --- | --- |
@@ -107,9 +107,20 @@ The engineering focus is turning noisy, continuous desktop observations into use
 
 Accessibility text can contain sensitive information. Redaction is best effort. The local API has no user authentication and must remain bound to loopback. Read [privacy and data handling](docs/privacy.md) before enabling capture. Never post real activity logs, screenshots, databases, or keys in issues.
 
+## Explore the project
+
+| Area | Contents |
+| --- | --- |
+| [Architecture](architecture/README.md) | Capture pipeline, background analysis, hierarchical context and tradeoffs |
+| [Platforms](platforms/README.md) | Windows and macOS status, inference providers and distribution |
+| [Integrations](integrations/README.md) | Local activity API and the agent-memory roadmap |
+| [Evaluations](evaluations/README.md) | Aggregate results across model, runtime and prompt configurations |
+| [Tools](tools/README.md) | Python utility for exploring evaluation scores and verifying exports |
+| [Documentation](docs/README.md) | Metrics, privacy, prompt experiments and development priorities |
+
 ## What comes next
 
-[Roadmap](docs/roadmap.md) · [Agent memory](docs/agent-memory.md) · [Evaluation methods](docs/evaluation.md) · [Privacy and data handling](docs/privacy.md)
+[Roadmap](docs/roadmap.md) · [Agent memory](integrations/README.md) · [Evaluation methods](docs/evaluation.md) · [Privacy and data handling](docs/privacy.md)
 
 ## About
 

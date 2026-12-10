@@ -1,6 +1,6 @@
 # Open-weight and closed-source model comparison
 
-[Evaluation methods](evaluation.md) · [All judge cohorts](evaluation-judges.md) · [Runtime metrics](evaluation-models.md) · [Application model support](model-support.md)
+[Evaluation methods](evaluation.md) · [All judge cohorts](evaluation-judges.md) · [Runtime metrics](evaluation-models.md) · [Application model support](../platforms/README.md)
 
 This view separates **open-weight/local candidates** from **closed-source API candidates** using the same recorded run (**R05**), reference rubric, **GPT-5.4-mini judge**, and **text-only candidate modality**. All 29 matching configurations are listed: 26 local and 3 closed-source. Rows are sorted by recorded mean final score within each group. The figure shows the first six local rows and all three closed-source rows.
 
@@ -61,6 +61,6 @@ The source-grounded run checks claims against captured evidence and reports hall
 
 ## From evaluation to deployment
 
-Windows beta currently uses the OpenAI API. macOS development supports OpenAI and local Qwen3.5-4B Q4_K_M with `generic_v8` (C08 in the historical archive). This integration choice is not a claim that Qwen3.5-4B is the highest-scoring candidate. The other evaluated models are research candidates, not interchangeable providers already shipped in the app. [Support matrix](model-support.md) · [Roadmap](roadmap.md#inference-and-model-choice).
+Windows beta currently uses the OpenAI API. macOS development supports OpenAI and local Qwen3.5-4B Q4_K_M with `generic_v8` (C08 in the historical archive). This integration choice is not a claim that Qwen3.5-4B is the highest-scoring candidate. The other evaluated models are research candidates, not interchangeable providers already shipped in the app. [Support matrix](../platforms/README.md) · [Roadmap](roadmap.md#inference-and-model-choice).
 
 Source: [judge aggregates](../evaluations/results/judge-scores.csv), joined by configuration ID to the [model inventory](../evaluations/results/configurations.csv).

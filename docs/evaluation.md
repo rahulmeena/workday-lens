@@ -4,7 +4,7 @@ Workday Lens was developed alongside a model-comparison and prompt-regression wo
 
 [Open-weight vs. closed-source comparison](evaluation-comparison.md) · [All models and runtime](evaluation-models.md) · [All judge scores](evaluation-judges.md) · [Prompt experiments](evaluation-prompts.md) · [Metric definitions](evaluation-metrics.md) · [Aggregate results](../evaluations/README.md)
 
-**Evaluation coverage is broader than application support.** Windows beta uses OpenAI for real inference; the macOS development version also implements local Qwen3.5-4B. The model inventory is a research record, not a provider compatibility list. [Current model support](model-support.md).
+**Evaluation coverage is broader than application support.** Windows beta uses OpenAI for real inference; the macOS development version also implements local Qwen3.5-4B. The model inventory is a research record, not a provider compatibility list. [Current model support](../platforms/README.md).
 
 | Scope | Verified count | Interpretation |
 | --- | ---: | --- |

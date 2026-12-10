@@ -6,6 +6,8 @@ Aggregate measurements from Workday Lens development, collected May 10–July 1,
 
 [Methods and limitations](../docs/evaluation.md) · [All models](../docs/evaluation-models.md) · [Judge scores](../docs/evaluation-judges.md) · [Prompt experiments](../docs/evaluation-prompts.md) · [Metric dictionary](../docs/evaluation-metrics.md)
 
+[Explore the tables locally with Python](../tools/README.md).
+
 ## Aggregate tables
 
 | File | Contents |
@@ -18,7 +20,7 @@ Aggregate measurements from Workday Lens development, collected May 10–July 1,
 | [Judge runs](results/judge-runs.csv) | Completed/failed counts and recorded judge identities |
 | [Runtime metadata](results/runtime-metadata.csv) | Recorded hardware/runtime fields; missing metadata remains unknown |
 | [Stored metrics](results/stored-metrics.csv) | All 32 stored metric names, including documented heuristics and placeholders |
-| [Prompt sweeps](results/prompts/) | Four retained 50-card experiments with all tested variants |
+| [Prompt sweeps](results/prompts) | Four retained 50-card experiments with all tested variants |
 
 ## Reading the results
 

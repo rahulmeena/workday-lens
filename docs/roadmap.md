@@ -24,7 +24,7 @@ These are development priorities, not release-date commitments.
 - Close feature gaps between providers, including local Gantt ranking/composition.
 - Compare candidate defaults on matched source inputs, with quality, memory, latency and cost reported separately.
 
-Today, Windows beta uses OpenAI for real inference; the macOS development version already implements OpenAI and local Qwen. [Current support and limitations](model-support.md).
+Today, Windows beta uses OpenAI for real inference; the macOS development version already implements OpenAI and local Qwen. [Current support and limitations](../platforms/README.md).
 
 ## Context quality
 
@@ -45,4 +45,4 @@ Historical aggregate scores and their limitations are published. A shareable dat
 - Preserve timestamps, source links and uncertainty when context is exported or summarized again.
 - Evaluate retrieval usefulness and evidence fidelity in downstream agent tasks.
 
-Structured summaries and hierarchy access already exist in the macOS development version. Packaged connectors, context exports and scoped sharing controls are planned; see [the current foundation](agent-memory.md).
+Structured summaries and hierarchy access already exist in the macOS development version. Packaged connectors, context exports and scoped sharing controls are planned; see [the current foundation](../integrations/README.md).
