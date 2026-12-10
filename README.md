@@ -8,7 +8,7 @@ Turn a day of desktop activity into a timeline you can understand. Workday Lens 
 
 That history becomes a lasting, structured memory on your machine, from short activity windows to daily and weekly summaries. It is also a foundation for giving your AI agents useful work context. Developers can retrieve summaries through the local API today; dedicated agent connectors are on the [roadmap](docs/roadmap.md#memory-for-your-agents). [Explore the agent-memory direction →](integrations/README.md)
 
-[Windows beta download](https://navya.ai/download) · [How it works](#how-it-works) · [Model support](#model-support) · [Evaluation](docs/evaluation.md) · [Architecture](architecture/README.md)
+[Windows beta download](https://navya.ai/download) · [Model support](#model-support) · [Evaluation](docs/evaluation.md) · [Architecture](architecture/README.md)
 
 ## Product preview
 
@@ -74,32 +74,6 @@ The inference provider depends on the version you run. **Evaluating a model does
 | Evaluation workflow | 25 local/open-weight and 4 closed-source model identities investigated | Research coverage; not a list of supported app providers |
 
 Local Qwen handles activity windows, hierarchical summaries and day stories; Gantt ranking/composition currently use deterministic fallbacks in local mode. Broader local-model choice, Windows local inference, and packaged setup are [roadmap work](docs/roadmap.md#inference-and-model-choice). [Provider details →](platforms/README.md)
-
-## How it works
-
-```mermaid
-flowchart LR
-    W[Windows: NVDA + Python relay] --> I[Platform ingest]
-    M[macOS: Swift accessibility helper] --> I
-    I --> B[Local buffers + SQLite]
-    B --> Q[Window assembly + worker queues]
-    Q --> L[Structured LLM analysis]
-    L --> R[Hierarchical summaries]
-    R --> T[Timeline + day story]
-    L -. source evidence .-> T
-```
-
-*The diagram describes the two implementations. The hierarchy and local Qwen path are in the macOS development version; Windows beta uses its earlier analysis pipeline.*
-
-The engineering focus is turning noisy, continuous desktop observations into useful context with bounded prompts, background processing, recoverable queues, and inspectable evidence. The [architecture guide](architecture/README.md) explains the implementation and tradeoffs.
-
-| Layer | Implementation |
-| --- | --- |
-| Native capture | Swift, AppKit, Accessibility APIs, CGEventTap; NVDA/Python on Windows |
-| Backend | Python, FastAPI, Pydantic, SQLAlchemy, SQLite |
-| Inference | Structured prompts, OpenAI API, local Qwen via llama.cpp |
-| Frontend | TypeScript, React, Next.js, TanStack Query |
-| Distribution | Windows launcher, PyInstaller, Inno Setup; macOS packaging planned |
 
 ## Privacy and limitations
 
